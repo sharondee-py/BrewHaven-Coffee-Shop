@@ -1,0 +1,23 @@
+{% extends "bookings/base.html" %}
+{% load static %}
+
+{% block title %}Menu - BrewHaven{% endblock %}
+
+{% block content %}
+<h2>Our Artisan Menu</h2>
+<p>Everything is crafted with care using the finest ingredients.</p>
+
+<div class="menu-container">
+    {% for product in products %}
+    <div class="menu-item">
+        <div class="menu-item-content">
+            <h3>{{ product.name }}</h3>
+            <p class="item-description">{{ product.description }}</p>
+            <p class="item-price">P{{ product.price }}</p>
+        </div>
+    </div>
+    {% empty %}
+    <p>Our menu is currently being updated. Please check back soon!</p>
+    {% endfor %}
+</div>
+{% endblock %}

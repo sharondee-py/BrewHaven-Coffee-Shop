@@ -1,0 +1,17 @@
+{% extends "bookings/base.html" %}
+{% load static %}
+
+{% block title %}Reserve a Table - BrewHaven{% endblock %}
+
+{% block content %}
+<h2>Reserve Your Table</h2>
+<p>Book your cozy corner at BrewHaven</p>
+
+<form method="post">
+    {% csrf_token %}  <!-- Security token - REQUIRED for all Django forms -->
+    
+    {{ form.as_p }}  <!-- This renders the form as paragraph tags -->
+    
+    <button type="submit" class="reserve-button">Check Availability & Reserve</button>
+</form>
+{% endblock %}
