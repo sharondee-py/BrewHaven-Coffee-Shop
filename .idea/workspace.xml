@@ -4,15 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c747aded-1bee-4f6d-872a-8e2761780b12" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/BrewHaven-api.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bookings/templates/bookings/homepage.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bookings/templates/bookings/urls.py" afterDir="false" />
+    <list default="true" id="c747aded-1bee-4f6d-872a-8e2761780b12" name="Changes" comment="Initial commit: BrewHaven">
+      <change afterPath="$PROJECT_DIR$/bookings/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bookings/static/bookings/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bookings/templates/bookings/about.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bookings/templates/bookings/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bookings/templates/bookings/contact.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bookings/templates/bookings/menu.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bookings/templates/bookings/reservation_success.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bookings/templates/bookings/reserve.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bookings/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/railway.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,6 +33,12 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/sharondee-py/BrewHaven-Coffee-Shop.git",
+    "accountId": "a3e5cbf0-416a-42e4-ad85-6f814120a365"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 1
 }]]></component>
@@ -71,6 +80,19 @@
       <option name="presentableId" value="Default" />
       <updated>1757421661998</updated>
     </task>
+    <task id="LOCAL-00001" summary="Initial commit: BrewHaven">
+      <option name="closed" value="true" />
+      <created>1757453671496</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1757453671511</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit: BrewHaven" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial commit: BrewHaven" />
   </component>
 </project>
